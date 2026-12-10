@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>द सोमानी फैमिली जेपर्डी 🏆</title>
+<style>
+:root{--navy:#07152f;--blue:#123f91;--blue2:#1760c5;--gold:#ffd34e;--cream:#fff8df;--muted:#b8c8e8;--panel:#10264d;--green:#5be0a0}
+*{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at 50% 0%,#1a4384 0,#0a1d40 45%,#050d20 100%);color:white;font-family:"Noto Sans Devanagari","Mangal","Arial",sans-serif;min-height:100vh;padding:18px}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;transition:transform .15s,filter .15s,background .15s}button:hover{filter:brightness(1.13);transform:translateY(-2px)}button:focus-visible{outline:3px solid white;outline-offset:3px}
+.shell{max-width:1440px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0 0 16px}.brand{text-align:center;flex:1}.brand h1{margin:0;color:var(--gold);font-size:clamp(26px,3vw,46px);text-shadow:0 3px 0 #805500,0 0 24px #ffcf4c66}.brand p{margin:5px 0 0;color:var(--muted);letter-spacing:2px;font-size:12px}.topbtn{background:#203e70;color:white;padding:11px 15px;border:1px solid #5576b5}
+.scorebar{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}.team{background:linear-gradient(135deg,#12356c,#0c2043);border:1px solid #4269a7;border-radius:16px;padding:12px 16px;box-shadow:0 8px 22px #0005}.teamhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.team h2{font-size:19px;margin:0;color:var(--gold)}.score{font-size:clamp(25px,3vw,38px);font-weight:900;font-variant-numeric:tabular-nums}.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.quick button{background:#1d5db5;color:white;padding:7px 10px;font-weight:700;font-size:13px}.quick .reset{background:#583d55}.boardwrap{background:#06132c;border:2px solid #d6a92d;border-radius:18px;padding:12px;box-shadow:0 15px 45px #0008}.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.category{background:linear-gradient(135deg,#164b9b,#0d2b63);border:1px solid #5782c6;border-radius:10px;min-height:72px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;color:#fff2b5;font-weight:900;font-size:clamp(13px,1.35vw,19px);line-height:1.25}.tile{min-height:74px;background:linear-gradient(145deg,#1b63c7,#10418e);color:var(--gold);font-size:clamp(20px,2.1vw,30px);font-weight:900;border:1px solid #6a9be2;box-shadow:inset 0 1px #ffffff33,0 4px 0 #08275b}.tile:active{transform:translateY(2px);box-shadow:none}.tile.gone{visibility:hidden;pointer-events:none}.boardnote{text-align:center;color:#a9bfeb;font-size:13px;margin:12px 0 0}
+.controls{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:14px 0}.action{padding:12px 18px;font-weight:800;background:var(--gold);color:#251a00}.secondary{background:#244777;color:white;border:1px solid #6a8fc6}.danger{background:#7b2c3d;color:white}
+.view{display:none}.view.active{display:block;animation:fade .25s ease}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.questionbox,.winnerbox{max-width:1050px;margin:22px auto;background:linear-gradient(145deg,#14366e,#091a39);border:2px solid var(--gold);border-radius:22px;padding:clamp(20px,4vw,48px);text-align:center;box-shadow:0 18px 50px #0008}
+.qmeta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.pill{background:#f4c944;color:#251900;padding:8px 16px;border-radius:99px;font-weight:900}.question{font-size:clamp(25px,4vw,44px);line-height:1.45;margin:28px 0;min-height:110px;display:grid;place-items:center}.answer{display:none;background:#092448;border:1px solid #6d96d0;border-radius:14px;padding:20px;margin:16px auto;font-size:clamp(23px,3vw,34px);color:#ffe17a;font-weight:900}.answer.show{display:block;animation:fade .2s}.award{display:none;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}.award.show{display:flex}.award button{padding:14px 22px;font-weight:900;font-size:17px;background:#f4c944;color:#201600}.award button:last-child{background:#70dca8}
+.winnerbox h2{font-size:clamp(30px,5vw,54px);color:var(--gold);margin:12px}.winner{font-size:clamp(28px,4vw,44px);font-weight:900;margin:22px}.finalscores{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}.finalscores div{background:#0a2044;border:1px solid #6486bf;border-radius:14px;padding:16px 25px;font-size:20px}.foot{text-align:center;color:#7892bf;font-size:11px;margin-top:15px}
+@media(max-width:720px){body{padding:9px}.top{flex-wrap:wrap}.brand{order:-1;flex-basis:100%}.scorebar{gap:7px}.team{padding:9px}.team h2{font-size:15px}.score{font-size:25px}.quick{gap:4px}.quick button{padding:6px;font-size:11px}.boardwrap{padding:7px}.board{gap:5px}.category{min-height:75px;padding:4px;font-size:11px}.tile{min-height:58px;font-size:18px}.topbtn{padding:8px;font-size:12px}}
+@media(max-width:420px){.scorebar{grid-template-columns:1fr}.category{font-size:10px}.tile{min-height:52px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top">
+<button class="topbtn" id="resetGameTop">↻ नया गेम</button>
+<div class="brand"><h1>द सोमानी फैमिली जेपर्डी 🏆</h1><p>THE FAMILY GAME SHOW • 25 सवाल • 2 टीमें</p></div>
+<button class="topbtn" id="winnerTop">🏆 विजेता देखें</button>
+</header>
+<section class="scorebar" aria-label="लाइव स्कोरबोर्ड">
+<div class="team"><div class="teamhead"><h2>🔵 टीम 1</h2><div class="score" id="score1">0</div></div><div class="quick" id="quick1"></div><div class="controls" style="justify-content:flex-start;margin:8px 0 0"><button class="topbtn" id="reset1">टीम 1 रीसेट</button></div></div>
+<div class="team"><div class="teamhead"><h2>🟡 टीम 2</h2><div class="score" id="score2">0</div></div><div class="quick" id="quick2"></div><div class="controls" style="justify-content:flex-start;margin:8px 0 0"><button class="topbtn" id="reset2">टीम 2 रीसेट</button></div></div>
+</section>
+<main>
+<section class="view active" id="boardView">
+<div class="boardwrap"><div class="board" id="board"></div><p class="boardnote">किसी भी पॉइंट पर क्लिक करके सवाल खोलें। सही जवाब पर चुनी हुई टीम को पॉइंट मिलेंगे।</p></div>
+<div class="controls"><button class="action" id="finishBtn">🏆 अंतिम स्कोर और विजेता</button><button class="secondary" id="resetGame">पूरा गेम रीसेट करें</button></div>
+</section>
+<section class="view" id="questionView">
+<div class="questionbox">
+<div class="qmeta"><span class="pill" id="qCategory"></span><span class="pill" id="qPoints"></span></div>
+<div class="question" id="qText"></div>
+<button class="action" id="revealBtn">उत्तर देखें</button>
+<div class="answer" id="answerText" aria-live="polite"></div>
+<div class="award" id="awardButtons"><button id="award1">🔵 टीम 1 को पॉइंट दें</button><button id="award2">🟡 टीम 2 को पॉइंट दें</button></div>
+<div class="controls"><button class="secondary" id="backBtn">← बोर्ड पर वापस जाएँ</button></div>
+</div>
+</section>
+<section class="view" id="winnerView">
+<div class="winnerbox"><div style="font-size:54px">🏆✨</div><h2>फैमिली जेपर्डी का विजेता!</h2><div class="winner" id="winnerText"></div><div class="finalscores"><div>🔵 टीम 1<br><strong id="final1">0</strong></div><div>🟡 टीम 2<br><strong id="final2">0</strong></div></div><div class="controls"><button class="action" id="winnerBack">गेम बोर्ड पर लौटें</button><button class="secondary" id="winnerReset">नया गेम शुरू करें</button></div></div>
+</section>
+</main>
+<p class="foot">ऑफलाइन गेम • आपका स्कोर इसी खुले गेम में तुरंत अपडेट होता है</p>
+</div>
+<script>
+"use strict";
+const categories = [
+{ name:"कौन सबसे ज़्यादा…", qs:[
+["परिवार में सबसे सख़्त कौन है?","Mumma"],
+["सबसे ज़्यादा पैसे किसके पास हैं?","Mumma"],
+["सबको हँसाने वाली कौन है?","Mumma"],
+["परिवार का सबसे बड़ा foodie कौन है?","Pooja"],
+["सबसे देर से तैयार कौन होता/होती है?","Pooja"]
+]},
+{ name:"परिवार के स्वभाव", qs:[
+["परिवार की सबसे बड़ी drama queen कौन है?","Prarthana"],
+["सबसे आलसी कौन है?","Babu"],
+["सबसे अच्छी सलाह कौन देता/देती है?","Babu"],
+["सबसे बड़ा perfectionist कौन है?","Pitaji"],
+["बहस जीतने वाली, भले ही गलत हों, कौन हैं?","Mumma"]
+]},
+{ name:"मज़ेदार आदतें", qs:[
+["टीवी देखते-देखते कौन सो जाता/जाती है?","Maa"],
+["अपने ही मज़ाक पर कौन हँसता/हँसती है?","Prarthana"],
+["अचानक नाचना किसे पसंद है?","Prarthana"],
+["रात में snacks कौन खाता/खाती है?","Pitaji"],
+["दूसरों की प्लेट से खाना कौन खाता/खाती है?","Pooja"]
+]},
+{ name:"पैसे और खरीदारी", qs:[
+["परिवार का सबसे बड़ा shopaholic कौन है?","Babu"],
+["सबसे ज़्यादा मोलभाव कौन करता/करती है?","Babu"],
+["shopping list में चीज़ें कौन भूल जाता/जाती है?","Babu"],
+["फोन खोने के लिए कौन मशहूर है?","Maa"],
+["surprise gifts कौन देता/देती है?","Pooja"]
+]},
+{ name:"परिवार के खास लोग", qs:[
+["परिवार का सबसे बड़ा tech expert कौन है?","Pooja"],
+["सबको lecture कौन देता/देती है?","Pitaji"],
+["परिवार की detective कौन है?","Prarthana"],
+["परिवार के कार्यक्रम कौन organise करता/करती है?","Pitaji"],
+["सिली topics पर debate कौन शुरू करता/करती है?","Pooja"]
+]}
+];
+const points=[100,200,300,400,500];
+let scores=[0,0], used=new Set(), current=null, revealed=false;
+const $=id=>document.getElementById(id);
+function show(view){document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));$(view).classList.add("active");}
+function renderScores(){ $("score1").textContent=scores[0].toLocaleString("en-US"); $("score2").textContent=scores[1].toLocaleString("en-US"); }
+function renderQuick(){
+ [1,2].forEach(team=>{const host=$("quick"+team);host.innerHTML="";points.forEach(p=>{const b=document.createElement("button");b.textContent="+"+p;b.title="टीम "+team+" के स्कोर में "+p+" जोड़ें";b.addEventListener("click",()=>{scores[team-1]+=p;renderScores();});host.appendChild(b);});});
+}
+function renderBoard(){
+ const board=$("board");board.innerHTML="";
+ categories.forEach((cat,c)=>{const head=document.createElement("div");head.className="category";head.textContent=cat.name;board.appendChild(head);});
+ // Build each category as a column, with five point tiles beneath its heading.
+ board.innerHTML="";
+ categories.forEach((cat,c)=>{
+   const col=document.createElement("div");col.style.display="grid";col.style.gridTemplateRows="minmax(74px,auto) repeat(5,minmax(58px,1fr))";col.style.gap="9px";
+   const head=document.createElement("div");head.className="category";head.textContent=cat.name;col.appendChild(head);
+   cat.qs.forEach((q,r)=>{const id=c*5+r;if(used.has(id))return;const b=document.createElement("button");b.className="tile";b.textContent=points[r];b.setAttribute("aria-label",cat.name+", "+points[r]+" अंक");b.addEventListener("click",()=>openQuestion(id));col.appendChild(b);});
+   board.appendChild(col);
+ });
+}
+function openQuestion(id){
+ if(used.has(id))return;
+ current=id;revealed=false;const c=Math.floor(id/5),r=id%5,q=categories[c].qs[r];
+ $("qCategory").textContent=categories[c].name;$("qPoints").textContent=points[r]+" अंक";
+ $("qText").textContent=q[0];$("answerText").textContent="सही जवाब: "+q[1];$("answerText").classList.remove("show");
+ $("awardButtons").classList.remove("show");$("revealBtn").style.display="inline-block";show("questionView");
+}
+function reveal(){if(current===null||used.has(current))return;revealed=true;$("answerText").classList.add("show");$("awardButtons").classList.add("show");$("revealBtn").style.display="none";}
+function award(team){
+ if(current===null||!revealed||used.has(current))return;
+ const r=current%5;scores[team-1]+=points[r];used.add(current);current=null;renderScores();renderBoard();show("boardView");
+ if(used.size===25)showWinner();
+}
+function showWinner(){ $("final1").textContent=scores[0].toLocaleString("en-US");$("final2").textContent=scores[1].toLocaleString("en-US");$("winnerText").textContent=scores[0]>scores[1]?"🎉 टीम 1 जीत गई!":scores[1]>scores[0]?"🎉 टीम 2 जीत गई!":"🤝 मुकाबला बराबरी पर रहा!";show("winnerView");}
+function resetGame(){if(!confirm("क्या आप पूरा गेम रीसेट करना चाहते हैं? सभी स्कोर और खेले गए सवाल साफ़ हो जाएँगे।"))return;scores=[0,0];used.clear();current=null;revealed=false;renderScores();renderBoard();show("boardView");}
+function resetTeam(team){if(!confirm("क्या टीम "+team+" का स्कोर रीसेट करना चाहते हैं?"))return;scores[team-1]=0;renderScores();}
+$("revealBtn").addEventListener("click",reveal);$("award1").addEventListener("click",()=>award(1));$("award2").addEventListener("click",()=>award(2));
+$("backBtn").addEventListener("click",()=>{show("boardView");});$("finishBtn").addEventListener("click",showWinner);$("winnerTop").addEventListener("click",showWinner);
+$("winnerBack").addEventListener("click",()=>show("boardView"));$("winnerReset").addEventListener("click",resetGame);
+$("resetGame").addEventListener("click",resetGame);$("resetGameTop").addEventListener("click",resetGame);
+$("reset1").addEventListener("click",()=>resetTeam(1));$("reset2").addEventListener("click",()=>resetTeam(2));
+renderQuick();renderScores();renderBoard();
+</script>
+</body>
+</html>
